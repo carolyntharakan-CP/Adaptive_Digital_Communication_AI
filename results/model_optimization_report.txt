@@ -1,0 +1,35 @@
+AI MODEL OPTIMIZATION REPORT
+============================================================
+Selected model: Optimized Random Forest
+Best CV F1: 0.863781
+
+Best hyperparameters:
+{
+    "n_estimators": 300,
+    "min_samples_split": 10,
+    "min_samples_leaf": 1,
+    "max_features": null,
+    "max_depth": 8,
+    "criterion": "entropy",
+    "class_weight": "balanced_subsample"
+}
+
+Performance comparison:
+                         Accuracy  Balanced_Accuracy  Macro_F1  Weighted_F1
+Baseline Random Forest   0.932407           0.883251  0.839500     0.937104
+Optimized Random Forest  0.936111           0.878908  0.841113     0.940251
+
+Classification report:
+              precision    recall  f1-score   support
+
+      Outage       0.99      0.96      0.97       608
+        BPSK       0.54      0.74      0.62        47
+        QPSK       0.75      0.87      0.80        98
+       16QAM       0.98      0.95      0.96       327
+
+    accuracy                           0.94      1080
+   macro avg       0.81      0.88      0.84      1080
+weighted avg       0.95      0.94      0.94      1080
+
+
+External test dataset remains untouched.

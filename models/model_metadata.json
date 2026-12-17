@@ -1,0 +1,56 @@
+{
+    "model": "RandomForestClassifier",
+    "features": [
+        "Estimated_SNR_dB",
+        "Normalized_Channel_Gain_Mean",
+        "Normalized_Channel_Gain_Std",
+        "Channel_Gain_CV"
+    ],
+    "classes": [
+        "Outage",
+        "BPSK",
+        "QPSK",
+        "16QAM"
+    ],
+    "target_ber": 0.01,
+    "random_state": 42,
+    "training_samples": 4320,
+    "validation_samples": 1080,
+    "training_accuracy": 0.9729166666666667,
+    "validation_accuracy": 0.9324074074074075,
+    "balanced_accuracy": 0.8832510706107031,
+    "macro_f1": 0.8394997858305333,
+    "weighted_f1": 0.9371044185211109,
+    "cross_validation_f1_mean": 0.848634035081085,
+    "cross_validation_f1_std": 0.012688720763932328,
+    "external_test_used": false,
+    "model_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 15,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 5,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "limitations": [
+        "Initial Random Forest baseline; not yet optimized.",
+        "Validation uses simulated development scenarios.",
+        "External DeepMIMO evaluation remains pending.",
+        "Feature importance is not causal.",
+        "Normalized gain features are mathematically related.",
+        "Classification accuracy alone does not establish BER compliance."
+    ]
+}

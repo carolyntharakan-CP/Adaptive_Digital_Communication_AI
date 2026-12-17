@@ -1,0 +1,40 @@
+{
+    "Model": "Optimized Random Forest",
+    "Total_Scenarios": 500,
+    "Active_Transmissions": 313,
+    "Outage_Scenarios": 187,
+    "Total_Transmitted_Bits": 16252928,
+    "Total_Bit_Errors": 18375,
+    "Overall_BER": 0.0011305655202557964,
+    "Target_BER": 0.01,
+    "BER_Compliance_Rate": 0.9904153354632588,
+    "Mean_Spectral_Efficiency": 1.984,
+    "Mean_Goodput": 1.761561740451389,
+    "Mean_Channel_Estimation_MSE": 0.06495725688224277,
+    "Channel_Types": [
+        "AWGN",
+        "Rayleigh",
+        "Rician"
+    ],
+    "Modulation_Distribution": {
+        "Outage": 187,
+        "BPSK": 42,
+        "QPSK": 67,
+        "16QAM": 204
+    },
+    "Limitations": [
+        "Simulation-based implementation.",
+        "No physical hardware transmission.",
+        "Channel estimation uses pilot-based least squares.",
+        "AI optimizes modulation selection, not channel estimation.",
+        "AWGN and Rician channels are additional generalization tests.",
+        "Rician K-factor is assumed to be 5 dB.",
+        "500 scenarios and SNR range of -5 to 45 dB are simulation design choices.",
+        "Modulation selection occurs once per scenario.",
+        "Prediction probabilities are not calibrated.",
+        "Goodput includes pilot overhead but excludes protocol and feedback overhead.",
+        "BER compliance is evaluated after transmission.",
+        "No guarantee of target BER for every scenario.",
+        "External DeepMIMO test results are not used for model tuning."
+    ]
+}

@@ -1,0 +1,4 @@
+Eb/N0: 10 dB
+Total bits: 1000
+Bit errors: 21
+BER: 0.021000

@@ -1,0 +1,36 @@
+{
+    "Model": "Optimized Random Forest",
+    "Target_BER": 0.01,
+    "Development_Samples": 5400,
+    "External_Test_Samples": 600,
+    "Pilot_Efficiency": 0.8888888888888888,
+    "SNR_Thresholds_dB": {
+        "BPSK": 18.0,
+        "QPSK": 19.0,
+        "16QAM": 25.0
+    },
+    "AI_vs_Conventional": {
+        "Spectral_Efficiency_Change_Percent": -77.35072065888812,
+        "Goodput_Change_Percent": -74.6577862773284,
+        "Reliable_Goodput_Change_Percent": 26.26663588774582,
+        "BER_Compliance_Change_Percentage_Points": 65.93661073496222,
+        "Outage_Rate_Change_Percentage_Points": 44.333333333333336
+    },
+    "Limitations": [
+        "Evaluation uses simulated DeepMIMO channel outcomes.",
+        "All strategies are evaluated on identical test scenarios.",
+        "SNR thresholds are calibrated using development data only.",
+        "Threshold search uses a 1 dB resolution.",
+        "BER violation penalty of 4.0 is a chosen design parameter.",
+        "The oracle has access to simulated BER outcomes.",
+        "The oracle is not a deployable prediction algorithm.",
+        "Goodput is an uncoded bit-level estimate.",
+        "BER-constrained goodput excludes scenarios exceeding target BER.",
+        "Spectral efficiency represents nominal bits per symbol.",
+        "Physical bandwidth and protocol overhead are excluded.",
+        "AI superiority is not assumed and must follow measured results.",
+        "External data originate from the same DeepMIMO environment.",
+        "Receiver-location independence is not independently verified.",
+        "This script has not been executed against the local project files."
+    ]
+}

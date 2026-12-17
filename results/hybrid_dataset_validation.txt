@@ -1,0 +1,110 @@
+HYBRID DATASET VALIDATION
+============================================================
+
+COMPLETE DATASET
+------------------------------------------------------------
+Total samples: 6000
+Total columns: 21
+Missing values: 0
+Duplicate rows: 0
+
+Modulation distribution:
+Best_Modulation
+Outage    3531
+BPSK       255
+QPSK       524
+16QAM     1690
+
+Class distribution percentages:
+Best_Modulation
+Outage    58.85
+BPSK       4.25
+QPSK       8.73
+16QAM     28.17
+
+Data source distribution:
+Data_Source
+Rayleigh    3000
+DeepMIMO    3000
+
+DEVELOPMENT DATASET
+------------------------------------------------------------
+Total samples: 5400
+Total columns: 21
+Missing values: 0
+Duplicate rows: 0
+
+Modulation distribution:
+Best_Modulation
+Outage    3042
+BPSK       236
+QPSK       490
+16QAM     1632
+
+Class distribution percentages:
+Best_Modulation
+Outage    56.33
+BPSK       4.37
+QPSK       9.07
+16QAM     30.22
+
+Data source distribution:
+Data_Source
+Rayleigh    3000
+DeepMIMO    2400
+
+EXTERNAL_TEST DATASET
+------------------------------------------------------------
+Total samples: 600
+Total columns: 21
+Missing values: 0
+Duplicate rows: 0
+
+Modulation distribution:
+Best_Modulation
+Outage    489
+BPSK       19
+QPSK       34
+16QAM      58
+
+Class distribution percentages:
+Best_Modulation
+Outage    81.50
+BPSK       3.17
+QPSK       5.67
+16QAM      9.67
+
+Data source distribution:
+Data_Source
+DeepMIMO    600
+
+DATASET SPLIT VALIDATION
+============================================================
+Overlapping sample IDs: 0
+
+AI FEATURE VALIDATION
+============================================================
+Training samples: 5400
+External_Test samples: 600
+
+Selected AI input features:
+- Estimated_SNR_dB
+- Normalized_Channel_Gain_Mean
+- Normalized_Channel_Gain_Std
+- Channel_Gain_CV
+
+Target variable:
+Best_Modulation
+
+VALIDATION SUMMARY
+============================================================
+Total samples: 6000
+Development samples: 5400
+External test samples: 600
+Errors: 0
+Warnings: 0
+
+Limitation: Raw receiver-location independence has not been independently verified.
+
+VALIDATION PASSED
+Dataset ready for model training.

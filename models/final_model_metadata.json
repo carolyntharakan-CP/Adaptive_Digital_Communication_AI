@@ -1,0 +1,74 @@
+{
+    "selected_model": "Optimized Random Forest",
+    "features": [
+        "Estimated_SNR_dB",
+        "Normalized_Channel_Gain_Mean",
+        "Normalized_Channel_Gain_Std",
+        "Channel_Gain_CV"
+    ],
+    "classes": [
+        "Outage",
+        "BPSK",
+        "QPSK",
+        "16QAM"
+    ],
+    "target_ber": 0.01,
+    "best_hyperparameters": {
+        "n_estimators": 300,
+        "min_samples_split": 10,
+        "min_samples_leaf": 1,
+        "max_features": null,
+        "max_depth": 8,
+        "criterion": "entropy",
+        "class_weight": "balanced_subsample"
+    },
+    "selected_model_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced_subsample",
+        "criterion": "entropy",
+        "max_depth": 8,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 10,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "best_cross_validation_f1": 0.8637812545911284,
+    "baseline_metrics": {
+        "Accuracy": 0.9324074074074075,
+        "Balanced_Accuracy": 0.8832510706107031,
+        "Macro_F1": 0.8394997858305333,
+        "Weighted_F1": 0.9371044185211109
+    },
+    "optimized_metrics": {
+        "Accuracy": 0.9361111111111111,
+        "Balanced_Accuracy": 0.8789080318796,
+        "Macro_F1": 0.8411129816181473,
+        "Weighted_F1": 0.9402514415128073
+    },
+    "selected_model_metrics": {
+        "Accuracy": 0.9361111111111111,
+        "Balanced_Accuracy": 0.8789080318796,
+        "Macro_F1": 0.8411129816181473,
+        "Weighted_F1": 0.9402514415128073
+    },
+    "external_test_used": false,
+    "limitations": [
+        "Hyperparameters selected using development training data.",
+        "Validation data used for final model selection.",
+        "Validation scores are not independent final test scores.",
+        "External DeepMIMO testing remains pending.",
+        "Classification performance does not guarantee BER compliance.",
+        "Receiver-location independence requires separate verification."
+    ]
+}

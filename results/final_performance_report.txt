@@ -1,0 +1,49 @@
+FINAL COMMUNICATION PERFORMANCE REPORT
+=================================================================
+
+SYSTEM INFORMATION
+{
+    "Model": "Optimized Random Forest",
+    "Target_BER": 0.01,
+    "Development_Samples": 5400,
+    "External_Test_Samples": 600,
+    "Pilot_Efficiency": 0.8888888888888888,
+    "SNR_Thresholds_dB": {
+        "BPSK": 18.0,
+        "QPSK": 19.0,
+        "16QAM": 25.0
+    },
+    "AI_vs_Conventional": {
+        "Spectral_Efficiency_Change_Percent": -77.35072065888812,
+        "Goodput_Change_Percent": -74.6577862773284,
+        "Reliable_Goodput_Change_Percent": 26.26663588774582,
+        "BER_Compliance_Change_Percentage_Points": 65.93661073496222,
+        "Outage_Rate_Change_Percentage_Points": 44.333333333333336
+    },
+    "Limitations": [
+        "Evaluation uses simulated DeepMIMO channel outcomes.",
+        "All strategies are evaluated on identical test scenarios.",
+        "SNR thresholds are calibrated using development data only.",
+        "Threshold search uses a 1 dB resolution.",
+        "BER violation penalty of 4.0 is a chosen design parameter.",
+        "The oracle has access to simulated BER outcomes.",
+        "The oracle is not a deployable prediction algorithm.",
+        "Goodput is an uncoded bit-level estimate.",
+        "BER-constrained goodput excludes scenarios exceeding target BER.",
+        "Spectral efficiency represents nominal bits per symbol.",
+        "Physical bandwidth and protocol overhead are excluded.",
+        "AI superiority is not assumed and must follow measured results.",
+        "External data originate from the same DeepMIMO environment.",
+        "Receiver-location independence is not independently verified.",
+        "This script has not been executed against the local project files."
+    ]
+}
+
+PERFORMANCE COMPARISON
+                Method  Total_Scenarios  Active_Transmissions  Outages  Outage_Rate  Overall_BER  BER_Compliant_Transmissions  BER_Target_Violations  BER_Compliance_Rate  Reliable_Transmission_Rate  Mean_Spectral_Efficiency  Mean_Goodput  BER_Constrained_Goodput  Modulation_Selection_Accuracy  Unnecessary_Outages
+            Fixed BPSK              600                   600        0     0.000000     0.180876                          111                    489             0.185000                    0.185000                  1.000000      0.728110                 0.163781                       0.031667                    0
+            Fixed QPSK              600                   600        0     0.000000     0.193642                           92                    508             0.153333                    0.153333                  2.000000      1.433525                 0.271407                       0.056667                    0
+           Fixed 16QAM              600                   600        0     0.000000     0.218872                           58                    542             0.096667                    0.096667                  4.000000      2.777343                 0.341960                       0.096667                    0
+    SNR-Based Adaptive              600                   395      205     0.341667     0.111667                           58                    337             0.146835                    0.096667                  2.428333      1.917483                 0.341960                       0.438333                    0
+     AI-Based Adaptive              600                   129      471     0.785000     0.006047                          104                     25             0.806202                    0.173333                  0.550000      0.485933                 0.431782                       0.940000                    0
+BER-Constrained Oracle              600                   111      489     0.815000     0.005684                          111                      0             1.000000                    0.185000                  0.531667      0.469906                 0.469906                       1.000000                    0

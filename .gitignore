@@ -1,0 +1,137 @@
+# ==========================================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# ==========================================================
+
+venv/
+.venv/
+deepmimo_venv/
+env/
+ENV/
+
+# ==========================================================
+# PYTHON CACHE AND COMPILED FILES
+# ==========================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================================
+# LARGE DATASETS AND RAW CHANNEL FILES
+# ==========================================================
+
+data/deepmimo/raw/
+data/deepmimo/scenarios/
+data/deepmimo/channel_coefficients.npy
+
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.mat
+*.zip
+*.tar
+*.tar.gz
+
+# ==========================================================
+# DEEPMIMO CACHE
+# ==========================================================
+
+.deepmimo/
+deepmimo_cache/
+DeepMIMO_Datasets/
+
+# ==========================================================
+# SENSITIVE INFORMATION
+# ==========================================================
+
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# ==========================================================
+# IDE AND EDITOR FILES
+# ==========================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================================
+# JUPYTER NOTEBOOK CACHE
+# ==========================================================
+
+.ipynb_checkpoints/
+
+# ==========================================================
+# OPERATING SYSTEM FILES
+# ==========================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================================
+# TEMPORARY FILES AND LOGS
+# ==========================================================
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+temp/
+tmp/
+logs/
+
+# ==========================================================
+# PYTHON BUILD AND DISTRIBUTION
+# ==========================================================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================================================
+# STREAMLIT CACHE
+# ==========================================================
+
+.streamlit/cache/
+
+# ==========================================================
+# RETAIN PROJECT DELIVERABLES
+# ==========================================================
+
+!app.py
+!README.md
+!requirements.txt
+!.streamlit/config.toml
+
+!src/
+!models/
+!results/
+!graphs/
+!notebooks/
+!screenshots/
+
+!models/*.pkl
+!models/*.json
+!results/*.csv
+!results/*.json
+!results/*.txt
+!graphs/*.png
+!graphs/*.svg
+!data/hybrid/*.csv

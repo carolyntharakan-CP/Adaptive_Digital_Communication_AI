@@ -1,0 +1,5 @@
+Eb/N0: 10 dB
+Total data bits: 90000
+Perfect CSI BER: 0.023133
+Estimated CSI BER: 0.044278
+Channel estimation MSE: 0.099685

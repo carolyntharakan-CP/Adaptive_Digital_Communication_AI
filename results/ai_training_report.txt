@@ -1,0 +1,33 @@
+AI MODULATION SELECTION TRAINING REPORT
+============================================================
+Training samples: 4320
+Validation samples: 1080
+Training accuracy: 0.972917
+Validation accuracy: 0.932407
+Balanced accuracy: 0.883251
+Macro F1-score: 0.839500
+Weighted F1-score: 0.937104
+Cross-validation F1: 0.848634
+Cross-validation std: 0.012689
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Outage       0.99      0.95      0.97       608
+        BPSK       0.54      0.77      0.63        47
+        QPSK       0.73      0.88      0.80        98
+       16QAM       0.98      0.94      0.96       327
+
+    accuracy                           0.93      1080
+   macro avg       0.81      0.88      0.84      1080
+weighted avg       0.95      0.93      0.94      1080
+
+
+Feature Importance:
+                     Feature  Importance
+            Estimated_SNR_dB    0.809416
+             Channel_Gain_CV    0.064536
+Normalized_Channel_Gain_Mean    0.063049
+ Normalized_Channel_Gain_Std    0.062998
+
+External test dataset has not been used.
